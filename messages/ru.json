@@ -7,11 +7,11 @@
 	"cmd1": "$ whoami",
 	"cmd2": "$ cat about.md",
 	"name": "Верас Никита",
-	"role": "senior frontend разработчик · react · vue · typescript",
-	"bio1": "6+ лет разработки продакшн UI",
-	"bio2": "Надёжный фронтенд: от UI до архитектуры",
-	"bio3": "Создаю продукты, которые любят пользовователи и бизнес",
-	"bio4": "открыт к новым возможностям",
+	"role": "senior software engineer · react · vue · typescript · node.js",
+	"bio1": "6+ лет разработки масштабируемых веб-приложений: IoT, GIS, CRM и gaming",
+	"bio2": "Frontend-архитектура, monorepo, тестирование и производительность",
+	"bio3": "AI-assisted workflows, менторинг и техническое лидерство",
+	"bio4": "живу в Армении · открыт к международным возможностям",
 	"write_cmd": "$ open links.txt",
 	"write_read": "→ read",
 	"contact_cmd": "$ echo $CONTACT",
@@ -20,6 +20,6 @@
 	"art2_title": "Как я построил SaaS и заработал ничего",
 	"art3_title": "Zed переизобрели Git для ии",
 	"art4_title": "Все винят ИИ в снижении Stack Overflow. Это правда?",
-	"meta_title": "Верас Никита — Senior Frontend разработчик",
-	"meta_description": "Портфолио Вераса Никиты. 6+ лет разработки продакшн UI на React, Vue и TypeScript. Открыт к сотрудничеству"
+	"meta_title": "Верас Никита — Senior Software Engineer",
+	"meta_description": "Портфолио Вераса Никиты. Senior Software Engineer с 6+ годами разработки масштабируемых веб-приложений на React, Vue и TypeScript. В Армении, открыт к международным возможностям."
 }

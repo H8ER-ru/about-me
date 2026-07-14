@@ -32,14 +32,17 @@ export function getExperience(): ExperienceEntry[] {
 			role: m.exp1_role(),
 			period: m.exp1_period(),
 			context: m.exp1_context(),
-			stack: 'Nuxt · Vue · Vitest · Vue Test Utils · TypeScript · TanStack · Turborepo · pnpm',
+			stack:
+				'React · Next · Vue · Nuxt · TypeScript · TanStack Query · PrimeVue · NestJS · Vite · Postgres · Docker',
 			descriptions: collectDescriptions(
 				m.exp1_desc1(),
 				m.exp1_desc2(),
 				m.exp1_desc3(),
 				m.exp1_desc4(),
 				m.exp1_desc5(),
-				m.exp1_desc6()
+				m.exp1_desc6(),
+				m.exp1_desc7(),
+				m.exp1_desc8()
 			),
 			accent: 'grn'
 		},
@@ -49,14 +52,12 @@ export function getExperience(): ExperienceEntry[] {
 			role: m.exp2_role(),
 			period: m.exp2_period(),
 			context: m.exp2_context(),
-			stack: 'React · Redux · RTL · Nest.js · TypeScript · Vite · GraphQL',
+			stack: 'Vue.js 3 · TypeScript · GraphQL · Lerna · Vite · OpenLayers · Vitest · Vue Test Utils',
 			descriptions: collectDescriptions(
 				m.exp2_desc1(),
 				m.exp2_desc2(),
 				m.exp2_desc3(),
-				m.exp2_desc4(),
-				m.exp2_desc5(),
-				m.exp2_desc6()
+				m.exp2_desc4()
 			),
 			accent: 'bdr-blu'
 		},
@@ -66,32 +67,16 @@ export function getExperience(): ExperienceEntry[] {
 			role: m.exp3_role(),
 			period: m.exp3_period(),
 			context: m.exp3_context(),
-			stack: 'Vue 3 · TypeScript · GraphQL · Lerna · Vite · OpenLayers · Vitest',
+			stack: 'Next.js · Nuxt · React · Vue · TypeScript · Nest.js · Express',
 			descriptions: collectDescriptions(
 				m.exp3_desc1(),
 				m.exp3_desc2(),
 				m.exp3_desc3(),
 				m.exp3_desc4(),
-				m.exp3_desc5()
+				m.exp3_desc5(),
+				m.exp3_desc6()
 			),
 			accent: 'bdr-mut'
-		},
-		{
-			company: m.exp4_company(),
-			companyUrl: m.exp4_company_url(),
-			role: m.exp4_role(),
-			period: m.exp4_period(),
-			context: m.exp4_context(),
-			stack: 'Vue 2 · Nuxt · React · Next.js · Webpack · Gulp · TypeScript',
-			descriptions: collectDescriptions(
-				m.exp4_desc1(),
-				m.exp4_desc2(),
-				m.exp4_desc3(),
-				m.exp4_desc4(),
-				m.exp4_desc5(),
-				m.exp4_desc6()
-			),
-			accent: 'bdr-blu'
 		}
 	];
 }
