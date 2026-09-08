@@ -6,6 +6,7 @@
 	import { page } from '$app/state';
 	import { getLocale, locales, localizeHref } from '$lib/paraglide/runtime';
 	import * as m from '$lib/paraglide/messages';
+	import { getContacts } from '$lib/portfolio/content';
 
 	let { children } = $props();
 
@@ -13,6 +14,21 @@
 	const title = $derived(m.meta_title());
 	const description = $derived(m.meta_description());
 	const canonicalUrl = $derived(page.url.href);
+
+	const contacts = getContacts();
+	const personJsonLd = $derived(
+		JSON.stringify({
+			'@context': 'https://schema.org',
+			'@type': 'Person',
+			name: m.name(),
+			url: canonicalUrl,
+			image: new URL('/me.jpg', page.url.origin).href,
+			jobTitle: m.role(),
+			description,
+			email: 'nik.veras2001@gmail.com',
+			sameAs: contacts.filter((c) => c.key !== 'email').map((c) => c.href)
+		}).replace(/</g, '\\u003c')
+	);
 
 	onMount(() => {
 		initTheme();
@@ -53,6 +69,9 @@
 	<meta name="twitter:description" content={description} />
 
 	<link rel="icon" href={favicon} />
+
+	{@html `<script type="application/ld+json">${personJsonLd}</script>`}
+
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
 	<link

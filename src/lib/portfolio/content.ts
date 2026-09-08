@@ -24,6 +24,54 @@ export interface ArticleEntry {
 	link: string;
 }
 
+export interface ContactEntry {
+	key: string;
+	label: string;
+	href: string;
+	text: string;
+}
+
+export function getContacts(): ContactEntry[] {
+	return [
+		{
+			key: 'email',
+			label: 'email',
+			href: 'mailto:nik.veras2001@gmail.com',
+			text: 'nik.veras2001@gmail.com'
+		},
+		{
+			key: 'telegram',
+			label: 'telegram',
+			href: 'https://t.me/H8err',
+			text: '@H8err'
+		},
+		{
+			key: 'github',
+			label: 'github',
+			href: 'https://github.com/H8ER-ru',
+			text: 'https://github.com/H8ER-ru'
+		},
+		{
+			key: 'linkedin',
+			label: 'linkedin',
+			href: 'https://www.linkedin.com/in/nikita-veras-h8er/',
+			text: 'https://www.linkedin.com/in/nikita-veras-h8er/'
+		},
+		{
+			key: 'getmentor',
+			label: 'getmentor',
+			text: 'https://getmentor.dev/mentor/nikita-veras-2968',
+			href: 'https://getmentor.dev/mentor/nikita-veras-2968'
+		},
+		{
+			key: 'habr',
+			label: 'habr',
+			href: 'https://habr.com/ru/users/nikveras/',
+			text: 'https://habr.com/ru/users/nikveras/'
+		}
+	];
+}
+
 export function getExperience(): ExperienceEntry[] {
 	return [
 		{
